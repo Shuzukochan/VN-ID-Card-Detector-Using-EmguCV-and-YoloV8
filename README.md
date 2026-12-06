@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f2385570-4c51-465e-b8b1-42ace07ad295" width="85%" alt="Recognition result">
+  <img src="docs/result.png" width="85%" alt="Recognition result">
 </p>
 
 ---
