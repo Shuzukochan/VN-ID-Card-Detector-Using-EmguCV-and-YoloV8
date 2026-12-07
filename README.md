@@ -226,4 +226,4 @@ modelYolo/              # ONNX models (you add these, git-ignored)
 
 ## License
 
-[MIT](LICENSE.md) © 2024 Shuzuko
+Released under the [MIT License](LICENSE.md) · © 2024 Shuzukochan
